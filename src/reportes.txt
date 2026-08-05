@@ -1,0 +1,4 @@
+=== REPORTES ===
+
+1. Generar reportegit add .
+git commit -m "Crear estructura para reportes"
