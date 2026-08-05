@@ -1,3 +1,5 @@
 === REGISTRO DE CLIENTES ===
 
 1. Registrar cliente
+2. Buscar cliente
+3. Listar clientes
