@@ -1,4 +1,5 @@
 === REPORTES ===
 
-1. Generar reportegit add .
-git commit -m "Crear estructura para reportes"
+1. Generar reporte
+2. Reporte de clientes
+3. Reporte de cuentas
