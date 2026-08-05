@@ -1,3 +1,5 @@
 === TRANSFERENCIAS ===
 
 1. Realizar transferencia
+2. Ver historial de transferencias
+3. Validar saldo disponible
